@@ -6,8 +6,8 @@ Turn-by-turn arrows and caller ID on the dash, live fuel range, ride recording a
 
 ## Download
 
-1. On your Android phone, open the **[latest release](../../releases/latest)**.
-2. Under **Assets**, tap **TorqPilot-Lite-1.9.0.apk**.
+1. On your Android phone, open this page in your browser.
+2. Tap **[TorqPilot-Lite-1.9.0.apk](TorqPilot-Lite-1.9.0.apk)**, then the **Download raw file** button (the download arrow).
 3. When the download finishes, open it. If Android asks, allow your browser to **install unknown apps**.
 4. If **Play Protect** shows a warning, tap **More details** then **Install anyway**. It appears because the app is not from the Play Store, not because anything is wrong with it.
 5. Open TorqPilot, switch the scooter's ignition on, and tap **Pair**.
